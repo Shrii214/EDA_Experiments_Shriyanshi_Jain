@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+tensorflow-cpu>=2.15,<2.17
+numpy
+pillow
+scipy
+python-multipart
